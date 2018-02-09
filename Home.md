@@ -6,3 +6,9 @@ Welcome to the ICP-4 wiki!
 
 
 ### 1) The login username and password obtained from source code are changed to sasleen and sasleen in the java class file. The XML layout file is created for the "username", "password" and "login" button. 
+![](https://github.com/SASLEENREZA/ICP-4/blob/master/Documentation/Screenshot%20(113).png)
+
+### 2)
+
+### 3) ![](https://github.com/SASLEENREZA/ICP-4/blob/master/Documentation/Screenshot%20(111).png)
+![](https://github.com/SASLEENREZA/ICP-4/blob/master/Documentation/Screenshot%20(112).png)
