@@ -9,7 +9,7 @@ Welcome to the ICP-4 wiki!
 ![](https://github.com/SASLEENREZA/ICP-4/blob/master/Documentation/Screenshot%20(113).png)
 ![](https://github.com/SASLEENREZA/ICP-4/blob/master/Documentation/Screenshot%20(114).png)
 
-### 2)
+### 2) The translate activity is created in java file and the layout of translate file with 4 text view rows and 2 buttons are created. 
 ![](https://github.com/SASLEENREZA/ICP-4/blob/master/Documentation/Screenshot%20(116).png)
 ![](https://github.com/SASLEENREZA/ICP-4/blob/master/Documentation/Screenshot%20(117).png)
 ![](https://github.com/SASLEENREZA/ICP-4/blob/master/Documentation/Screenshot%20(115).png)
