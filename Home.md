@@ -5,7 +5,7 @@ Welcome to the ICP-4 wiki!
 ### WIKI : 
 
 
-### 1) The login username and password obtained from source code are changed to sasleen and sasleen in the java class file. The XML layout file is created for the "username", "password" and "login" button. 
+### 1) A new project is created in Android Studio with blank activity. The login username and password obtained from source code are changed to sasleen and sasleen in the java class file. The XML layout file is created for the "username", "password" and "login" button. 
 ![](https://github.com/SASLEENREZA/ICP-4/blob/master/Documentation/Screenshot%20(113).png)
 ![](https://github.com/SASLEENREZA/ICP-4/blob/master/Documentation/Screenshot%20(114).png)
 
