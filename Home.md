@@ -10,5 +10,4 @@ Welcome to the ICP-4 wiki!
 
 ### 2)
 
-### 3) ![](https://github.com/SASLEENREZA/ICP-4/blob/master/Documentation/Screenshot%20(111).png)
-![](https://github.com/SASLEENREZA/ICP-4/blob/master/Documentation/Screenshot%20(112).png)
+### 3)
